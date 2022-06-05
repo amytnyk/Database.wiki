@@ -25,5 +25,5 @@ print("Dnipro" in population_tree)
 # False
 
 print(list(population_tree))
-#
+# [('Kyiv', 2900000), ('Lviv', 1000000)]
 ```
