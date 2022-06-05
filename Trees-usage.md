@@ -1,7 +1,7 @@
 Every implemented tree inherits AbstractTree class. That means you can use every method declared in AbstractTree, e.g `get, contains, insert, delete, __iter__`
 
 Example:
-`
+```
 from core.trees.red_black_tree import RedBlackTree
 
 population_tree = RedBlackTree()
@@ -26,4 +26,4 @@ print("Dnipro" in population_tree)
 
 print(list(population_tree))
 #
-`
+```
