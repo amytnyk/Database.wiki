@@ -10,4 +10,8 @@ This is done by dividing the vertex with 3 data elements into a parent and child
 
 Thus, the tree is always balanced (all leaf nodes are on the same level).
 
-![Two Three Tree Example](https://github.com/amytnyk/Database/blob/main/assets/images/two_three_tree.png)
+![Two Three Tree Example](https://github.com/amytnyk/Database/blob/main/assets/images/two_thr````ee_tree.png)
+
+## BTree
+
+Every node in BTree can have more than one data elements. In the BTree of order `m` every node should have at most `m` children (or `m - 1` items) and at least `ceil(m + 1) - 1` children
