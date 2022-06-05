@@ -14,4 +14,6 @@ Thus, the tree is always balanced (all leaf nodes are on the same level).
 
 ## BTree
 
-Every node in BTree can have more than one data elements. In the BTree of order `m` every node should have at most `m` children (or `m - 1` items) and at least `ceil(m / 2)` children
+Every node in BTree can have more than one data elements. In the BTree of order `m` every node (except root) should have at most `m` children (or `m - 1` elements) and at least `ceil(m / 2) - 1` elements.
+
+Unlike AVL, RedBlack or other trees it's always perfectly balanced (ie. every leaf has the same depth)
