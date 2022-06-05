@@ -103,3 +103,9 @@ Zero balance is assigned when inserting the leaf. The process of including the v
 * Faster than the red-black when searching
 ### Disadvantages
 * Uses rotations for almost every operation and, as a result, is slower than the red-black tree when inserting or deleting an element
+### Space complexity
+Always O(n)
+### Time complexity
+Insertion, deletion, and traversal O(log n) in all cases
+
+Search O(1) in the best case otherwise O(log n)
