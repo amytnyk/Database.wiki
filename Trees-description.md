@@ -34,6 +34,14 @@ The main idea and advantage of a REdBlackTree is that it does not always need to
 Thus, without worsening the complexity of the algorithm, we can make some concessions to the requirements for the height of the tree.
 We can increase the height of the tree without permanent balancing. The minimum and maximum height in the tree can differ by 2, for example, in one subtree we have a height of 10 and in another 20, while the complexity is o (2logn) and remains logarithmic.
 
+In a red-black tree, the black height allows us to do this, that is, the number of black nodes from any leaf element is the same.
+The main properties of the tree are preserved thanks to 5 main conditions. From which we get the rules for adding and removing elements.
+1. Each node is either red or black and each node always has 2 children. even when it is a leaf, we add 2 leaf elements to it that have no other parameters than color - it is always black
+2. Tree root is always black.
+3. Rednode has only black children.
+4. Black height always the same/
+5. Each new elements always the red.
+
 ### In this pictures you can see that black height in each case the same. 
 ### Also on the images you can clearly see the feature of the height of the tree described earlier.
 ![](https://github.com/amytnyk/Database/blob/4bb6fa6b60703f31a42a3cbb0655d32d6265e8ed/assets/images/black_height1.png)
