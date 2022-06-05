@@ -49,3 +49,57 @@ The main properties of the tree are preserved thanks to 5 main conditions. From 
 ![](https://github.com/amytnyk/Database/blob/4bb6fa6b60703f31a42a3cbb0655d32d6265e8ed/assets/images/black_height2.png)
 
 ![](https://github.com/amytnyk/Database/blob/4bb6fa6b60703f31a42a3cbb0655d32d6265e8ed/assets/images/black_height3.png)
+
+## AVL tree short info
+
+### Miscellaneous information
+
+It was created in 1962 and named after inventors Adelson-Velsky and Landis. It is a self-balancing binary search tree.
+
+Also, it was the first invented self-balancing BST.
+
+AVL tree when adding numbers from 1 to 10 alternately.
+![1-10](https://github.com/amytnyk/Database/blob/4bb6fa6b60703f31a42a3cbb0655d32d6265e8ed/assets/images/1-10graph.png)
+
+### Usage
+
+AVL trees are recommended when you need to search for an item in fixed data quickly.
+
+If the data is dynamic, i.e., many insert and delete operations, it is better to use red-black trees.
+
+### Implementation
+
+In order to achieve self-balancing properties, the AVL tree uses four types of rotations and unique insertion/deletion methods.
+
+#### Right rotation
+
+![r_rotation.gif](https://github.com/amytnyk/Database/blob/4bb6fa6b60703f31a42a3cbb0655d32d6265e8ed/assets/images/r_rotation.gif)
+
+#### Left-Right rotation
+
+![lr_rotation.gif](https://github.com/amytnyk/Database/blob/4bb6fa6b60703f31a42a3cbb0655d32d6265e8ed/assets/images/lr_rotation.gif)
+
+#### Left and Right-Left rotations
+
+They are the same as right and left-right rotations, just mirrored.
+
+#### Insetion
+
+Mainly, it is done in the same way as in BST, but it checks its balance, and if it is not less or equal to 1, it uses rotations to self-balance.
+
+Zero balance is assigned when inserting the leaf. The process of including the vertice consists of three parts:
+* Going through the search path until the key can't be found in the tree.
+* Inclusion of a new vertex in the tree and determining the resulting balancing indicators.
+* Backtrack the search path and check each vertice's balance indicator. If necessary - rebalance.
+
+#### Deletion
+
+* If the vertice is a leaf, remove it and balance its ancestors from its father to the root.
+* If the vertice **is not** a leaf, find the closest value in the subtree of the greatest height. Move it to the place of the removed vertex, thus calling the procedure for its removal.
+
+### Advantages
+* Efficient
+* Self-balancing
+* Faster than the red-black when searching
+### Disadvantages
+* Uses rotations for almost every operation and, as a result, is slower than the red-black tree when inserting or deleting an element
