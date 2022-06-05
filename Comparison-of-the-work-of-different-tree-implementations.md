@@ -1,5 +1,3 @@
-# Comparison of the work of different tree implementations
-
 In order to compare the speed of trees on the insertion of elements, search and delete, as well as to check the memory usage of different implementations of trees, a module "Tree profiler" was developed.  
 It graphically depicts the dependence of time (memory usage) depending on the size of the tree and the different types of trees.
 
