@@ -10,7 +10,7 @@ This is done by dividing the vertex with 3 data elements into a parent and child
 
 Thus, the tree is always balanced (all leaf nodes are on the same level).
 
-![Two Three Tree Example](https://github.com/amytnyk/Database/blob/main/assets/images/two_thr````ee_tree.png)
+![Two Three Tree Example](https://github.com/amytnyk/Database/blob/main/assets/images/two_three_tree.png)
 
 ## BTree
 
