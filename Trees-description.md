@@ -12,14 +12,6 @@ Thus, the tree is always balanced (all leaf nodes are on the same level).
 
 ![Two Three Tree Example](https://github.com/amytnyk/Database/blob/main/assets/images/two_three_tree.png)
 
-## BTree
-
-Every node in BTree can have more than one data elements. In the BTree of order `m` every node (except root) should have at most `m` children (or `m - 1` elements) and at least `ceil(m / 2) - 1` elements.
-
-Unlike AVL, RedBlack or other trees it's always perfectly balanced (ie. every leaf has the same depth)
-
-![BTree Example](https://github.com/amytnyk/Database/blob/main/assets/images/btree.png)
-
 ## RedBlackTree
 
 ### Was invented in 1972 by Rudolf Bayer
@@ -198,3 +190,11 @@ After second rotation:
 **Double right-left rotation.**
 
 Similar to zig-zag rotation, but from other side.
+
+## BTree
+
+Every node in BTree can have more than one data elements. In the BTree of order `m` every node (except root) should have at most `m` children (or `m - 1` elements) and at least `ceil(m / 2) - 1` elements.
+
+Unlike AVL, RedBlack or other trees it's always perfectly balanced (ie. every leaf has the same depth)
+
+![BTree Example](https://github.com/amytnyk/Database/blob/main/assets/images/btree.png)
